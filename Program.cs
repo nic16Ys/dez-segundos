@@ -1,5 +1,4 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.Write(" 0");
+﻿Console.Write(" 0");
 Thread.Sleep(1000);
 Console.Write(" 1");
 Thread.Sleep(1000);
@@ -21,4 +20,3 @@ Console.Write(" 9");
 Thread.Sleep(1000);
 Console.Write(" 10");
 Thread.Sleep(1000);
-// Vulgo luiz bonitao
